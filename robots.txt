@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://eduvik-classes.onrender.com/sitemap.xml
