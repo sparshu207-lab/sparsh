@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" role="img" aria-labelledby="t d">
+  <title id="t">Senior classes at Eduvik</title><desc id="d">Subject learning support for senior school students.</desc>
+  <rect width="720" height="500" rx="28" fill="#fff7eb"/><circle cx="648" cy="84" r="116" fill="#f1b765" opacity=".16"/><circle cx="80" cy="442" r="128" fill="#536af0" opacity=".08"/>
+  <rect x="54" y="48" width="50" height="50" rx="15" fill="#536af0"/><path d="M68 60h23v6H75v6h14v6H75v6h16v6H68z" fill="white"/>
+  <text x="121" y="80" fill="#111b36" font-family="Arial,sans-serif" font-size="19" font-weight="700">EDUVIK CLASSES</text>
+  <text x="56" y="166" fill="#bd803b" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="3">STEP INTO SENIOR SCHOOL</text>
+  <text x="52" y="242" fill="#111b36" font-family="Arial,sans-serif" font-size="62" font-weight="700">Classes 11–12</text>
+  <text x="57" y="291" fill="#6c7690" font-family="Arial,sans-serif" font-size="23">Go deeper, one clear step at a time.</text>
+  <rect x="56" y="341" width="608" height="2" fill="#eadfcf"/>
+  <text x="57" y="390" fill="#18223d" font-family="Arial,sans-serif" font-size="21" font-weight="700">Maths  ·  Physics  ·  Chemistry</text>
+  <text x="57" y="426" fill="#18223d" font-family="Arial,sans-serif" font-size="21" font-weight="700">Humanities subjects</text>
+  <text x="57" y="470" fill="#6c7690" font-family="Arial,sans-serif" font-size="15">Ask us about current subjects and batches</text>
+</svg>
+
