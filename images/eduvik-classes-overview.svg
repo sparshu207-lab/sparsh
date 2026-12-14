@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" role="img" aria-labelledby="t d">
+  <title id="t">Eduvik Classes 6 to 10</title><desc id="d">CBSE learning support for Mathematics, Science, Social Science and English.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4f5ff"/><stop offset="1" stop-color="#e3fff3"/></linearGradient></defs>
+  <rect width="720" height="500" rx="28" fill="url(#bg)"/><circle cx="630" cy="85" r="95" fill="#536af0" opacity=".08"/><circle cx="75" cy="450" r="120" fill="#45c99f" opacity=".10"/>
+  <rect x="54" y="48" width="50" height="50" rx="15" fill="#536af0"/><path d="M68 60h23v6H75v6h14v6H75v6h16v6H68z" fill="white"/>
+  <text x="121" y="80" fill="#111b36" font-family="Arial,sans-serif" font-size="19" font-weight="700">EDUVIK CLASSES</text>
+  <text x="56" y="166" fill="#536af0" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="3">CBSE LEARNING SUPPORT</text>
+  <text x="52" y="242" fill="#111b36" font-family="Arial,sans-serif" font-size="62" font-weight="700">Classes 6–10</text>
+  <text x="57" y="291" fill="#6c7690" font-family="Arial,sans-serif" font-size="23">Build strong basics. Learn with confidence.</text>
+  <rect x="56" y="341" width="608" height="2" fill="#d9def0"/>
+  <text x="57" y="390" fill="#18223d" font-family="Arial,sans-serif" font-size="21" font-weight="700">Mathematics  ·  Science  ·  Social Science</text>
+  <text x="57" y="426" fill="#18223d" font-family="Arial,sans-serif" font-size="21" font-weight="700">English</text>
+  <text x="57" y="470" fill="#6c7690" font-family="Arial,sans-serif" font-size="15">Qutub Vihar, New Delhi</text>
+</svg>
+
